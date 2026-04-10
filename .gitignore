@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.uv/
+dist/
+*.egg-info/
+.env
+.env.local
+
+# Runtime state — gitignored because it grows unboundedly and contains personal data
+config/seen_items.json
+config/seen_items.json.bak
+
+# Daily cache — contains email content, always regenerated
+cache/daily_raw_data.json

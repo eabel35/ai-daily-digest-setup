@@ -1,0 +1,43 @@
+{
+  "email_senders": [
+    "ksred@ghost.io",
+    "theneuron@newsletter.theneurondaily.com",
+    "hello@snacks.robinhood.com",
+    "thebatch@deeplearning.ai",
+    "dan@tldrnewsletter.com",
+    "swyx@latent.space",
+    "hello@bensbites.beehiiv.com",
+    "importai@jack-clark.net",
+    "lastweekinai@substack.com"
+  ],
+  "subreddits": [
+    "ClaudeAI",
+    "OpenAI",
+    "ArtificialIntelligence",
+    "AIAssisted",
+    "AI_Agents",
+    "MachineLearning",
+    "PromptEngineering",
+    "LocalLLaMA"
+  ],
+  "twitter_accounts": [
+    "steipete",
+    "karpathy",
+    "kloss_xyz",
+    "swyx",
+    "arscontexta",
+    "AnthropicAI",
+    "OpenAI",
+    "GoogleDeepMind"
+  ],
+  "nitter_instances": [
+    "https://nitter.net",
+    "https://nitter.privacydev.net",
+    "https://nitter.poast.org",
+    "https://nitter.1d4.us",
+    "https://nitter.kavin.rocks"
+  ],
+  "reddit_score_threshold": 10,
+  "reddit_post_limit": 25,
+  "seen_items_max_age_days": 30
+}
